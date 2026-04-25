@@ -1,3 +1,4 @@
+//dashboard
 import 'package:flutter/material.dart';
 
 class DashboardScreen extends StatelessWidget {
@@ -6,9 +7,6 @@ class DashboardScreen extends StatelessWidget {
     final email =
         ModalRoute.of(context)!.settings.arguments as String? ?? 'User';
 
-    // =========================
-    // DATA BERITA (DUMMY)
-    // =========================
     final List<Map<String, String>> news = [
       {
         'title': 'Teknologi AI Semakin Berkembang Pesat',
@@ -78,9 +76,6 @@ class DashboardScreen extends StatelessWidget {
         padding: EdgeInsets.all(16),
         child: Column(
           children: [
-            // =========================
-            // HEADER USER
-            // =========================
             Card(
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(15),
@@ -105,9 +100,6 @@ class DashboardScreen extends StatelessWidget {
 
             SizedBox(height: 10),
 
-            // =========================
-            // LIST BERITA
-            // =========================
             Expanded(
               child: ListView.builder(
                 itemCount: news.length,
