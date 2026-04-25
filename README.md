@@ -1,17 +1,32 @@
 # utsabdi
 
-A new Flutter project.
+**ONAPPS** - flutter UTS project
+ONAPPS adalah aplikasi mobile sederhana berbasis Flutter yang dibuat untuk memenuhi tugas Ujian Tengah Semester (UTS). Project ini dikembangkan di dalam folder lokal bernama utsabdi dan menampilkan fitur autentikasi serta dashboard berita.
 
-## Getting Started
+**Daftar Fitur**
+Login dengan validasi email & password
+Show / Hide password
+Validasi form
+Loading saat login
+Lupa Password (simulasi)
+Dashboard berisi 10 berita (ListView)
+Logout system
 
-This project is a starting point for a Flutter application.
+**Cara Menjalankan**
+1. masuk ke folder project
+cd utsabdi
+2. Install dependency:
+flutter pub get
+3. Jalankan aplikasi:
+flutter run
 
-A few resources to get you started if this is your first Flutter project:
+**Screenshot**
+Login screen:
+![Login](images/Login.png)
+Dashboard :
+![Dashboard](images/Dashboard.png)
+Lupa Password:
+![Lupapassword](images/Lupapassword.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**Package yang Digunakan:**
+flutter
