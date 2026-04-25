@@ -24,8 +24,33 @@ class _LoginScreenState extends State<LoginScreen> {
     await Future.delayed(Duration(seconds: 2));
 
     if (email == 'admin@gmail.com' && password == 'Admin123') {
-      Navigator.pushReplacementNamed(context, '/dashboard', arguments: email);
+      setState(() => isLoading = false);
+
+      // POPUP BERHASIL
+      showDialog(
+        context: context,
+        builder: (context) => AlertDialog(
+          title: Text("Sukses"),
+          content: Text("Login Berhasil!"),
+          actions: [
+            TextButton(
+              onPressed: () {
+                Navigator.pop(context); // tutup popup
+
+                Navigator.pushReplacementNamed(
+                  context,
+                  '/dashboard',
+                  arguments: email,
+                );
+              },
+              child: Text("OK"),
+            ),
+          ],
+        ),
+      );
     } else {
+      setState(() => isLoading = false);
+
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(
@@ -34,8 +59,6 @@ class _LoginScreenState extends State<LoginScreen> {
         ),
       );
     }
-
-    setState(() => isLoading = false);
   }
 
   @override
